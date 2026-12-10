@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987639206960",
+    "project_id": "motion-lab13-ozod",
+    "storage_bucket": "motion-lab13-ozod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987639206960:android:bf5cf4656d14fb1f2d89f5",
+        "android_client_info": {
+          "package_name": "com.example.firebase_check"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqrhb84Zn-vFQLSGca33wGG1EtkMbTJ54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
